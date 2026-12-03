@@ -1,0 +1,9 @@
+{
+  "name": "Ha-Meem BWL Re-Wash Report",
+  "short_name": "BWL Report",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#dff8fc",
+  "theme_color": "#087d88",
+  "orientation": "portrait"
+}
