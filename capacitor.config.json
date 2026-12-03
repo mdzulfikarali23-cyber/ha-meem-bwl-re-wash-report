@@ -1,7 +1,7 @@
 {
   "appId": "com.hameem.bwlrewashreport",
   "appName": "Ha-Meem BWL Re-Wash Report",
-  "webDir": ".",
+  "webDir": "www",
   "server": {
     "androidScheme": "https"
   }
